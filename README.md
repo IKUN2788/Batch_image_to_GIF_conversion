@@ -1,3 +1,5 @@
+<img width="704" height="634" alt="PixPin_2026-03-17_10-59-05" src="https://github.com/user-attachments/assets/4a19d88a-8ed1-45be-ab04-fa292fdd76b6" />
+
 # 基于 PyQt5 的批量图片转 GIF 工具：支持自定义顺序与间隔时间
 
 在日常办公或自媒体创作中，我们经常需要将多张静态图片（如截屏、摄影作品或分步演示图）合成为一个 GIF 动态图。市面上虽然有很多在线工具，但往往存在隐私泄露风险、上传限制或强制水印。
